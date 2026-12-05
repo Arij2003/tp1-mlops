@@ -1,0 +1,19 @@
+{
+  "registry_name": "breast-cancer-classifier",
+  "registry_version": 1,
+  "run_id": "9f007ce83e784873a85dc49b80b435bb",
+  "model": "gb",
+  "params": {
+    "n_estimators": "100",
+    "learning_rate": "0.1"
+  },
+  "metrics": {
+    "accuracy": 0.9473684210526315,
+    "precision": 0.95,
+    "recall": 0.9047619047619048,
+    "f1": 0.926829268292683,
+    "roc_auc": 0.9791666666666666,
+    "cv_recall": 0.9235294117647058,
+    "cv_f1": 0.9259852051385306
+  }
+}

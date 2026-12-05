@@ -1,19 +1,22 @@
 {
   "registry_name": "breast-cancer-classifier",
-  "registry_version": 1,
-  "run_id": "9f007ce83e784873a85dc49b80b435bb",
+  "registry_version": 2,
+  "run_id": "b9693040389c4be39fb8978095823c5d",
   "model": "gb",
   "params": {
     "n_estimators": "100",
     "learning_rate": "0.1"
   },
   "metrics": {
-    "accuracy": 0.9473684210526315,
-    "precision": 0.95,
-    "recall": 0.9047619047619048,
-    "f1": 0.926829268292683,
-    "roc_auc": 0.9791666666666666,
-    "cv_recall": 0.9235294117647058,
-    "cv_f1": 0.9259852051385306
+    "champion_accuracy": 0.5789473684210527,
+    "champion_precision": 0.4666666666666667,
+    "champion_recall": 1.0,
+    "champion_f1": 0.6363636363636364,
+    "champion_roc_auc": 0.9722222222222222,
+    "challenger_accuracy": 0.8596491228070176,
+    "challenger_precision": 0.76,
+    "challenger_recall": 0.9047619047619048,
+    "challenger_f1": 0.8260869565217391,
+    "challenger_roc_auc": 0.9656084656084656
   }
 }
